@@ -22,7 +22,6 @@ The dataset used in this project was obtained from Kaggle and contains historica
 
 The dashboard displays **Data from: 2014–2022** to clarify the period covered by the analysis.
 
-> Add the original Kaggle dataset link here when available.
 
 ---
 
