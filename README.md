@@ -66,6 +66,7 @@ The final dataset contains approximately **45,890 listings** and **22 columns**.
 ### 2. SQL Analysis
 
 The cleaned dataset was imported into MySQL for analytical querying.
+Note: Some SQL results differ slightly from the dashboard because the SQL analysis separates sale from rent listings and groups districts by city.
 
 The SQL analysis included:
 
